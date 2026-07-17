@@ -1,0 +1,12 @@
+{
+  "_comment": "Bedrock/regional price override. USD per 1,000,000 tokens. Copy to price.json and edit for your region. cache_write_mult applies to cache_creation tokens, cache_read_mult to cache hits. Model keys match by substring of the model id (longest match wins).",
+  "cache_write_mult": 1.25,
+  "cache_read_mult": 0.10,
+  "models": {
+    "opus": {"input": 15.0, "output": 75.0},
+    "sonnet": {"input": 3.0, "output": 15.0},
+    "haiku": {"input": 0.80, "output": 4.0},
+    "fable": {"input": 3.0, "output": 15.0}
+  },
+  "fallback": {"input": 15.0, "output": 75.0}
+}
